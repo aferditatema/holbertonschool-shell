@@ -1,1 +1,2 @@
-shell basic
+#!/bin/bash
+su betty
